@@ -7,6 +7,11 @@ Projektiplaan
 Nimekiri (kinkisoov, piknik)
 Tehnoloogia
 Otsustasime kasutada Java+Spring tehnoloogiat
+Rollid:
+Jaanus- backend arendaja
+Jaak -  pm
+Andres - frontend arendaja
+
 
 
 
