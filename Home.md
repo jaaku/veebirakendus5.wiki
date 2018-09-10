@@ -8,9 +8,13 @@ Nimekiri (kinkisoov, piknik)
 Tehnoloogia
 Otsustasime kasutada Java+Spring tehnoloogiat
 Rollid:
-Jaanus- backend arendaja
-Jaak -  pm
-Andres - frontend arendaja
+Jaanus- backend arendaja (6 tundi nädalas)
+Jaak -  pm (6 tundi nädalas)
+Andres - frontend arendaja (6 tundi nädalas)
+Kombineeritud arendamine nii ühiselt kui igaüks eraldi.
+ 
+
+
 
 
 
