@@ -6,6 +6,12 @@ Jaanus Rebane, Jaak Ungro, Andres Püss
 Projektiplaan
 Nimekiri (kinkisoov, piknik)
 Tehnoloogia
+Otsustasime kasutada Java+Spring tehnoloogiat
+
+
+
+
+
 
 
 Prototüüp
