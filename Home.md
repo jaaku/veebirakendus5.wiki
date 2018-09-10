@@ -1,5 +1,11 @@
 Welcome to the veebirakendus5 wiki!
 
 Meeskond
-Plaan
+Jaanus Rebane, Jaak Ungro, Andres Püss
+
+Projektiplaan
+Nimekiri (kinkisoov, piknik)
+Tehnoloogia
+
+
 Prototüüp
