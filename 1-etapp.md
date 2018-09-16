@@ -1,2 +1,3 @@
 1 etapis tehtud tööd:  
-[Prototüüp](http://iplotz.com/app/viewernew.php?k=47495d2844da469c984f3fcb5fba5029&pr=158602&pg=158602_7&a=172806) 
+[Prototüüp](http://iplotz.com/app/viewernew.php?k=47495d2844da469c984f3fcb5fba5029&pr=158602&pg=158602_7&a=172806)  
+Githubi [issue](https://github.com/jaaku/veebirakendus5/issues)-d loodud ülevaate saamiseks. 
