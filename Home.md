@@ -14,13 +14,3 @@ Andres - frontend arendaja (6 tundi nädalas)
 Kombineeritud arendamine nii ühiselt kui igaüks eraldi.
  
 
-
-
-
-
-
-
-
-
-
-Prototüüp
