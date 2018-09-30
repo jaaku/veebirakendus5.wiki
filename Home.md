@@ -1,7 +1,7 @@
 Veebirakendus5 wiki
 
 Meeskond   
-Jaanus Rebane, Jaak Ungro, Andres Püss  
+Jaanus Rebase, Jaak Ungro, Andres Püss  
 
 Rakendus: 
 Soovinimekirjade koostamise rakendus.
